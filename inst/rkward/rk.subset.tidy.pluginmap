@@ -20,8 +20,8 @@
 		name="rk.subset.tidy"
 		shortinfo="An RKWard GUI plugin for subsetting cases and variables using dplyr (filter, slice, select, arrange)."
 		longinfo="An RKWard GUI plugin for subsetting cases and variables using dplyr (filter, slice, select, arrange)."
-		version="0.0.1"
-		releasedate="2026-09-16"
+		version="0.0.2"
+		releasedate="2026-09-19"
 		url="https://github.com/AlfCano/rk.subset.tidy"
 		license="GPL (&gt;= 3)"
 	>

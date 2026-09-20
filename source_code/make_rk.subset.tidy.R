@@ -15,7 +15,7 @@ local({
     ),
     about = list(
       desc = "An RKWard GUI plugin for subsetting cases and variables using dplyr (filter, slice, select, arrange).",
-      version = "0.0.1",
+      version = "0.0.2",
       url = "https://github.com/AlfCano/rk.subset.tidy",
       license = "GPL (>= 3)"
     )
@@ -96,8 +96,8 @@ local({
       label = "Row Range", id.name = "c1_range_frame"
   )
 
-  c1_n_head <- rk.XML.spinbox("Number of rows (n)", id.name = "c1_n_head", min = 1, initial = 5, real = FALSE)
-  c1_n_tail <- rk.XML.spinbox("Number of rows (n)", id.name = "c1_n_tail", min = 1, initial = 5, real = FALSE)
+  c1_n_head <- rk.XML.spinbox("Number of top rows (n)", id.name = "c1_n_head", min = 1, initial = 5, real = FALSE)
+  c1_n_tail <- rk.XML.spinbox("Number of bottom rows (n)", id.name = "c1_n_tail", min = 1, initial = 5, real = FALSE)
   c1_n_samp <- rk.XML.spinbox("Number of random rows (n)", id.name = "c1_n_samp", min = 1, initial = 5, real = FALSE)
 
   # --- Interface Logic for C1 ---

@@ -67,8 +67,8 @@
 									<spinbox label="To row" id="c1_range_to" initial="10" min="1" type="integer" />
 								</row>
 							</frame>
-							<spinbox label="Number of rows (n)" id="c1_n_head" initial="5" min="1" type="integer" />
-							<spinbox label="Number of rows (n)" id="c1_n_tail" initial="5" min="1" type="integer" />
+							<spinbox label="Number of top rows (n)" id="c1_n_head" initial="5" min="1" type="integer" />
+							<spinbox label="Number of bottom rows (n)" id="c1_n_tail" initial="5" min="1" type="integer" />
 							<spinbox label="Number of random rows (n)" id="c1_n_samp" initial="5" min="1" type="integer" />
 							<stretch />
 						</column>

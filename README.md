@@ -1,6 +1,6 @@
 # rk.subset.tidy
 
-![Version](https://img.shields.io/badge/Version-0.0.1-blue.svg)
+![Version](https://img.shields.io/badge/Version-0.0.2-blue.svg)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 ![RKWard](https://img.shields.io/badge/Platform-RKWard-green)
 [![R Linter](https://github.com/AlfCano/rk.subset.tidy/actions/workflows/lintr.yml/badge.svg)](https://github.com/AlfCano/rk.subset.tidy/actions/workflows/lintr.yml)
@@ -24,6 +24,17 @@
 
 ---
 
+## What's New in Version 0.0.2
+
+**🔍 Smart Basic Filtering & UX Polish**
+
+*   **Interactive Basic Filter:** Added a new beginner-friendly "Basic Filter" interface to the Subset Cases tool. Users can now build logical conditions point-and-click style using variable slots and operator dropdowns. 
+*   **Dynamic UI Logic:** The interface now uses RKWard XML logic to smartly hide the "Value" input box when checking for missing data (`is.na()` or `!is.na()`), keeping the dialogue clean and preventing user errors. The advanced text box remains available for complex multi-condition queries.
+*   **UX Clarity:** Resolved ambiguous UI labels in the slicing tab. Spinboxes now explicitly distinguish between "Number of top rows" and "Number of bottom rows" for better user guidance.
+*   **Bug Fixes & i18n:** Fixed a JavaScript string concatenation bug that prevented the success message from displaying the saved object's name. Fully updated the translation dictionaries (ES, PT-BR, FR, DE) to cover the new UI elements.
+
+---
+
 ## ⚙️ Prerequisites
 
 You must have [RKWard](https://rkward.kde.org/) installed along with the following R package:
@@ -36,11 +47,12 @@ install.packages("dplyr")
 
 ## 🚀 Installation
 
-You can install this plugin directly from GitHub using `devtools` inside your RKWard console:
+You can install this plugin directly from GitHub using `remotes` inside your RKWard console:
 
 ```R
 # Install the plugin
-devtools::install_github("AlfCano/rk.subset.tidy")
+library("remotes")
+install_github("AlfCano/rk.subset.tidy")
 ```
 
 Once installed, restart RKWard, navigate to **Settings -> Configure RKWard -> Plugins**, and activate `rk.subset.tidy`.
