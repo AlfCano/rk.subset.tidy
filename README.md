@@ -1,6 +1,6 @@
 # rk.subset.tidy
 
-![Version](https://img.shields.io/badge/Version-0.0.2-blue.svg)
+![Version](https://img.shields.io/badge/Version-0.1.0-blue.svg)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 ![RKWard](https://img.shields.io/badge/Platform-RKWard-green)
 [![R Linter](https://github.com/AlfCano/rk.subset.tidy/actions/workflows/lintr.yml/badge.svg)](https://github.com/AlfCano/rk.subset.tidy/actions/workflows/lintr.yml)
@@ -24,6 +24,13 @@
 
 ---
 
+## 🚀 What's New in Version 0.1.0
+
+*   **Optional Factor Level Dropping (`forcats::fct_drop`):** Added a *Drop unused factor levels (`forcats::fct_drop`)* checkbox in the **Output** tab of both *Subset Cases* and *Select & Arrange* to remove empty factor levels left behind after filtering or slicing.
+*   **RKWard Label Preservation:** Added automatic restoration of `.rk.meta`, `label`, and `variable.label` attributes after `dplyr::filter()`, `slice()`, `arrange()`, and `forcats::fct_drop()`, preventing `vctrs`/`forcats` from stripping variable descriptions in the RKWard Data Viewer.
+*   **Safe & Fast 50-Row Previews:** Moved previews to dedicated handlers with explicit `require(dplyr)` / `require(forcats)` loading, limited output to 50 rows (slicing `head(50)` *before* sorting in *Select & Arrange* to avoid freezing on multi-million-row datasets), and added `is_preview` safety guards in `printout`.
+*   **Clean Packaging:** Formally declared `dplyr` and `forcats` in `rk.XML.dependencies()`, added pre-clean `unlink()`, and updated translations.
+
 ## What's New in Version 0.0.2
 
 **🔍 Smart Basic Filtering & UX Polish**
@@ -40,7 +47,7 @@
 You must have [RKWard](https://rkward.kde.org/) installed along with the following R package:
 
 ```R
-install.packages("dplyr")
+install.packages(c("dplyr", "forcats"))
 ```
 
 ---

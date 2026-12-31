@@ -1,14 +1,19 @@
 Package: rk.subset.tidy
 Type: Package
 Title: An RKWard GUI plugin for subsetting cases and variables using
-        dplyr (filter, slice, select, arrange).
-Version: 0.0.2
-Date: 2026-09-19
+        dplyr (filter, slice, select, arrange) with optional factor
+        level dropping via forcats and RKWard label preservation.
+Version: 0.1.0
+Date: 2026-12-30
 Author: Alfonso Cano
 Maintainer: Alfonso Cano <alfonso.cano@correo.buap.mx>
+Depends: R (>= 3.5.0)
+Suggests: dplyr, forcats
 Enhances: rkward
 Description: An RKWard GUI plugin for subsetting cases and variables
-        using dplyr (filter, slice, select, arrange).
+        using dplyr (filter, slice, select, arrange) with optional
+        factor level dropping via forcats and RKWard label
+        preservation.
 License: GPL (>= 3)
 Encoding: UTF-8
 LazyLoad: yes

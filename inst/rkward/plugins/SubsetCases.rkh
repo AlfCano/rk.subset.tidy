@@ -44,6 +44,8 @@
 		<setting id="c1_n_samp">
 		</setting>
 		<caption id="tab_Output" />
+		<setting id="c1_drop_lvls">
+		</setting>
 		<setting id="c1_save">
 		</setting>
 	</settings>

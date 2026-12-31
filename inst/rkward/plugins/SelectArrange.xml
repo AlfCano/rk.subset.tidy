@@ -35,7 +35,9 @@
 						</column>
 					</tab>
 					<tab label="Output" id="tab_Output">
-						<column id="clm_svbjctS2PP">
+						<column id="clm_chc2D1S2PP">
+							<checkbox id="c2_drop_lvls" label="Drop unused factor levels (forcats::fct_drop)" value="1" />
+							<stretch />
 							<saveobject label="Save sorted/selected data as" checkable="true" checked="true" initial="tidy_data" id="c2_save" />
 							<preview label="Preview" id="prv_Preview" mode="data" />
 						</column>

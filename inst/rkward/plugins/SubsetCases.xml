@@ -74,7 +74,9 @@
 						</column>
 					</tab>
 					<tab label="Output" id="tab_Output">
-						<column id="clm_svbjctS1PP">
+						<column id="clm_chc1D1S1PP">
+							<checkbox id="c1_drop_lvls" label="Drop unused factor levels (forcats::fct_drop)" value="1" />
+							<stretch />
 							<saveobject label="Save subset as" checkable="true" checked="true" initial="subset_data" id="c1_save" />
 							<preview label="Preview" id="prv_Preview" mode="data" />
 						</column>

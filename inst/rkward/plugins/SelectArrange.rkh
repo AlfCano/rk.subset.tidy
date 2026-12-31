@@ -32,6 +32,8 @@
 		<setting id="c2_desc">
 		</setting>
 		<caption id="tab_Output" />
+		<setting id="c2_drop_lvls">
+		</setting>
 		<setting id="c2_save">
 		</setting>
 	</settings>

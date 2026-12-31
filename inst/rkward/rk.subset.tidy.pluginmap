@@ -12,16 +12,22 @@
 		this code was generated using the rkwarddev package.
 	perhaps don't make changes here, but in the rkwarddev script instead!
 	-->
-	<!--
-		<dependencies>
-		</dependencies>
-	-->
+	<dependencies
+		R_min_version="3.5.0"
+	>
+		<package
+			name="dplyr"
+		/>
+		<package
+			name="forcats"
+		/>
+	</dependencies>
 	<about
 		name="rk.subset.tidy"
-		shortinfo="An RKWard GUI plugin for subsetting cases and variables using dplyr (filter, slice, select, arrange)."
-		longinfo="An RKWard GUI plugin for subsetting cases and variables using dplyr (filter, slice, select, arrange)."
-		version="0.0.2"
-		releasedate="2026-09-19"
+		shortinfo="An RKWard GUI plugin for subsetting cases and variables using dplyr (filter, slice, select, arrange) with optional factor level dropping via forcats and RKWard label preservation."
+		longinfo="An RKWard GUI plugin for subsetting cases and variables using dplyr (filter, slice, select, arrange) with optional factor level dropping via forcats and RKWard label preservation."
+		version="0.1.0"
+		releasedate="2026-12-30"
 		url="https://github.com/AlfCano/rk.subset.tidy"
 		license="GPL (&gt;= 3)"
 	>
